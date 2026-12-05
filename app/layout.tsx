@@ -8,6 +8,21 @@ export const metadata: Metadata = {
     'Kaizen School Management System — attendance, academics, exams, fees, communication, and parent portal for Kaizen Model School.',
   manifest: '/manifest.webmanifest',
   applicationName: 'Kaizen School Management System',
+  openGraph: {
+    title: 'Kaizen School Management System',
+    description:
+      'Kaizen School Management System — attendance, academics, exams, fees, communication, and parent portal for Kaizen Model School.',
+    url: 'https://kaizen-topaz-kappa.vercel.app/',
+    type: 'website',
+    images: [
+      {
+        url: 'https://kaizen-topaz-kappa.vercel.app/icons/icon-512.png',
+        width: 512,
+        height: 512,
+        alt: 'Kaizen School Management System',
+      },
+    ],
+  },
 };
 
 export const viewport: Viewport = {
