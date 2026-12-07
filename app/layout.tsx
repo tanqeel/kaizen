@@ -16,9 +16,9 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://kaizen-topaz-kappa.vercel.app/icons/icon-512.png',
-        width: 512,
-        height: 512,
+        url: 'https://tanqeel-og-images.vercel.app/kaizen-og-home.png',
+        width: 1200,
+        height: 630,
         alt: 'Kaizen School Management System',
       },
     ],
