@@ -121,7 +121,7 @@ export type NavItem = { href: string; label: string; perm: Permission; hideFor?:
 /** Sidebar navigation. Items are filtered by role at render time. */
 export const NAV_ITEMS: NavItem[] = [
   // Parents live in "My Children" — the generic Dashboard duplicates it, so hide it for them.
-  { href: '/', label: 'Dashboard', perm: 'dashboard.view', hideFor: ['PARENT'] },
+  { href: '/dashboard', label: 'Dashboard', perm: 'dashboard.view', hideFor: ['PARENT'] },
   { href: '/portal', label: 'My Children', perm: 'portal.view' },
   { href: '/students', label: 'Students', perm: 'students.view' },
   { href: '/attendance', label: 'Attendance', perm: 'attendance.view' },
